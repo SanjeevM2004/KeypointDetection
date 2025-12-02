@@ -1,0 +1,20 @@
+
+# Data
+training.csv
+test.csv
+IdLookupTable.csv
+sample_submission.csv
+submission.csv
+
+# Models
+*.h5
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# System
+.DS_Store
+Thumbs.db
